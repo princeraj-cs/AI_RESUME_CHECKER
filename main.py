@@ -107,7 +107,6 @@ if analyze and uploaded_file:
                 time.sleep(delay)
 
         st.write_stream(stream_data())
-
     
     except Exception as e:
         st.error(f"An error occured: {str(e)}")
